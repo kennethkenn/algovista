@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoVista | Algorithm Visualizer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="logo">AlgoVista</div>
+
+        <nav class="nav-tabs">
+            <button class="tab-btn active" data-tab="sorting">Sorting</button>
+            <button class="tab-btn" data-tab="pathfinding">Pathfinding</button>
+        </nav>
+
+        <div id="controls-sorting" class="control-panel">
+            <div class="control-group">
+                <label class="control-label">Algorithm</label>
+                <select id="algo-select-sorting" class="tab-btn active" style="width: 100%; text-align: left;">
+                    <option value="quicksort">Quick Sort</option>
+                    <option value="mergesort">Merge Sort</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label class="control-label">Array Size</label>
+                <input type="range" class="input-range" id="array-size" min="10" max="200" value="100">
+            </div>
+
+            <button class="btn-primary" id="randomize-btn">Randomize Array</button>
+        </div>
+
+        <div id="controls-pathfinding" class="control-panel" style="display: none;">
+            <div class="control-group">
+                <label class="control-label">Algorithm</label>
+                <select id="algo-select-pathfinding" class="tab-btn active" style="width: 100%; text-align: left;">
+                    <option value="astar">A* Search</option>
+                    <option value="dijkstra">Dijkstra</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label class="control-label">Grid Size</label>
+                <input type="range" class="input-range" id="grid-size" min="10" max="50" value="25">
+            </div>
+
+            <button class="btn-primary" id="randomize-walls-btn" style="margin-bottom: 0.5rem;">Randomize Walls</button>
+            <button class="btn-primary btn-secondary" id="clear-grid-btn">Clear Walls</button>
+        </div>
+
+        <div style="margin-top: auto;">
+            <div class="control-group">
+                <label class="control-label">Animation Speed</label>
+                <input type="range" class="input-range" id="anim-speed" min="1" max="100" value="50">
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="canvas-container">
+            <canvas id="visual-canvas"></canvas>
+
+            <div class="playback-controls">
+                <button class="playback-btn" id="step-back">⏮</button>
+                <button class="playback-btn" id="play-pause">▶</button>
+                <button class="playback-btn" id="step-forward">⏭</button>
+            </div>
+
+            <div class="overlay-info">
+                <h3 id="algo-title-overlay">Quick Sort</h3>
+                <p class="algorithm-desc" id="algo-desc-overlay">
+                    A divide-and-conquer algorithm that picks a 'pivot' and partitions the array.
+                </p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="label">Time Complexity</span>
+                        <span class="value" id="stat-time">O(n log n)</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="label">Space Complexity</span>
+                        <span class="value" id="stat-space">O(log n)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+
+</html>

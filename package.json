@@ -1,0 +1,13 @@
+{
+  "name": "algo-visualizer",
+  "version": "1.0.0",
+  "description": "Algorithm Visualizer",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
