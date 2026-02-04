@@ -31,7 +31,7 @@ You need a modern web browser and a local web server (to handle ES Modules).
 
 1.  **Clone the project**:
     ```bash
-    git clone https://github.com/your-username/algovista.git
+    git clone https://github.com/kennethkenn/algovista.git
     cd algovista
     ```
 
